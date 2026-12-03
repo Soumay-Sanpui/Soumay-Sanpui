@@ -21,7 +21,6 @@ I'm a Software Engineer working full-time & pursuing my **Master of Computer App
 
 I'm drawn to understanding how systems work *under the hood*. Whether it's reading about OS internals and computer architecture, or tracing through how a production system behaves under load — I find the fundamentals genuinely interesting, not just useful.
 
--  **Currently:** Software Engineer @ X Technologies *(Remote, Sydney AU)*
 -  **Studying:** MCA @ C-DAC · CGPA: 8.6
 -  **Based in:** Delhi, India
 -  **Goal:** Land a top-tier SDE role at a company building things at scale
@@ -70,7 +69,7 @@ I'm drawn to understanding how systems work *under the hood*. Whether it's readi
 
 | Role | Company | Period |
 |---|---|---|
-| 💼 Software Engineer | X Technologies *(Remote, Sydney AU)* | Sep 2024 – Present |
+| 💼 Software Engineer | X Technologies *(Remote, Sydney AU)* | Sep 2024 – Aug 2026 |
 | 🛠 Full Stack Developer | Indian Tapas *(Freelance, Netherlands)* | Mar 2025 – Jul 2025 |
 | 🎨 Frontend Developer | Digital Ipsum *(Internship, Delhi)* | Jul 2024 – Aug 2024 |
 
